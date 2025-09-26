@@ -1,7 +1,6 @@
 package com.dsafoundation.algoprep.patterns;
 
 import java.util.Scanner;
-// run and check which pattern it is
 public class Pattern6 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

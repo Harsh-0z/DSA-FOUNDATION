@@ -1,5 +1,5 @@
 package com.dsafoundation.algoprep.functions;
-
+//factorial code o(n)
 import java.util.Scanner;
 
  class Function1 {
